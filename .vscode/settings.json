@@ -1,0 +1,11 @@
+
+{
+    "emeraldwalk.runonsave": {
+        "commands": [
+            {
+                "match": ".*index\\.html$",
+                "cmd": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}\\.vscode\\auto-push.ps1\""
+            }
+        ]
+    }
+}
